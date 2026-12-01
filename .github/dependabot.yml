@@ -8,3 +8,9 @@ updates:
       interval: monthly
     commit-message:
       prefix: ci
+    # The init and analyze steps of the CodeQL action must use the same
+    # version, so they update together in one pull request.
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action/*"
